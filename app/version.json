@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.3.4",
-    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-9.apk",
-    "notes":  "Playlists abrem para você ver antes de tocar. Atualização mais simples, sem aviso do navegador.",
+    "versionCode":  10,
+    "versionName":  "1.3.5",
+    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-10.apk",
+    "notes":  "Botão Baixar nas playlists automáticas.",
     "force":  false
 }
