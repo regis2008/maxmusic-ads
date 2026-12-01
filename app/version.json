@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.3.3",
-    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-8.apk",
-    "notes":  "Teste de atualização: versão 1.3.3.",
+    "versionCode":  9,
+    "versionName":  "1.3.4",
+    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-9.apk",
+    "notes":  "Playlists abrem para você ver antes de tocar. Atualização mais simples, sem aviso do navegador.",
     "force":  false
 }
