@@ -1,7 +1,7 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.3.5",
-    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-10.apk",
-    "notes":  "Botão Baixar nas playlists automáticas.",
+    "versionCode":  12,
+    "versionName":  "1.3.7",
+    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-12.apk",
+    "notes":  "Aviso \u0027Atualização pronta\u0027 ao terminar o download, para instalar com um toque.",
     "force":  false
 }
