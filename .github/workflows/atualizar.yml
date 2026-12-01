@@ -1,0 +1,34 @@
+name: Atualizar anúncios
+# Copia a lista de anúncios montada pelo n8n (a cada 6 h) para o GitHub Pages lido pelo app Max Music.
+on:
+  schedule:
+    - cron: '20 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar e conferir
+        env:
+          URL: ${{ secrets.N8N_ADS_URL }}
+        run: |
+          curl -fsS --max-time 60 "$URL" -o novo.json
+          python3 - <<'PY'
+          import json
+          d = json.load(open('novo.json', encoding='utf-8'))
+          ads = d.get('ads')
+          assert isinstance(ads, list) and len(ads) >= 3, 'poucos anuncios: mantem o arquivo anterior'
+          for a in ads:
+              assert a['link'].startswith('https://') and a['image'].startswith('https://')
+          json.dump(d, open('ads.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          PY
+          rm novo.json
+      - name: Publicar
+        run: |
+          git config user.name "maxmusic-anuncios"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ads.json
+          git diff --cached --quiet || { git commit -m "Atualiza anúncios"; git push; }
