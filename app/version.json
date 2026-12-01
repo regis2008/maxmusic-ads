@@ -1,7 +1,7 @@
 {
-    "versionCode":  7,
-    "versionName":  "1.3.2",
-    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-7.apk",
-    "notes":  "Melhoria de segurança: o aviso do Play Protect fica mais leve.",
+    "versionCode":  8,
+    "versionName":  "1.3.3",
+    "apkUrl":  "https://regis2008.github.io/maxmusic-ads/app/MaxMusic-8.apk",
+    "notes":  "Teste de atualização: versão 1.3.3.",
     "force":  false
 }
