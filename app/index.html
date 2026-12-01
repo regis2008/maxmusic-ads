@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar Max Music</title>
+<meta name="robots" content="noindex">
+<style>
+  :root {
+    --bg: #070b09; --card: #111a15; --line: #1f2c25; --text: #eef5f0; --muted: #9db3a6;
+    --accent: #3bea7e; --accent-ink: #062312; --warn: #f5c451;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 520px; margin: 0 auto; padding: 28px 16px 48px; }
+  .logo { display: flex; align-items: center; gap: 12px; }
+  .bars { display: flex; gap: 4px; align-items: center; height: 36px; }
+  .bars i { width: 6px; border-radius: 3px; background: var(--accent); display: block; }
+  h1 { font-size: 28px; margin: 0; }
+  .sub { color: var(--muted); margin: 6px 0 22px; }
+  .btn {
+    display: block; text-align: center; text-decoration: none; font-weight: 700; font-size: 18px;
+    background: var(--accent); color: var(--accent-ink); border-radius: 999px; padding: 16px 20px;
+  }
+  .btn.alt { background: transparent; color: var(--accent); border: 2px solid var(--accent); font-size: 16px; padding: 12px 16px; }
+  .ver { text-align: center; color: var(--muted); font-size: 14px; margin: 8px 0 26px; }
+  .banner {
+    display: none; background: #2a2210; border: 1px solid #5c4a18; color: #f8e6b0;
+    border-radius: 14px; padding: 14px; margin-bottom: 18px;
+  }
+  .banner p { margin: 0 0 10px; }
+  h2 { font-size: 19px; margin: 26px 0 12px; }
+  ol { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  ol > li {
+    counter-increment: s; position: relative; background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 14px 14px 14px 56px; margin-bottom: 10px;
+  }
+  ol > li::before {
+    content: counter(s); position: absolute; left: 14px; top: 14px; width: 30px; height: 30px;
+    border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 800;
+    display: grid; place-items: center;
+  }
+  .say { color: var(--muted); font-size: 14px; display: block; margin-top: 2px; }
+  .chip {
+    display: inline-block; background: #9cc1ff; color: #10213f; border-radius: 999px;
+    padding: 1px 10px; font-weight: 600; font-size: 14px; white-space: nowrap;
+  }
+  .link { color: #9cc1ff; font-weight: 600; white-space: nowrap; }
+  .note { border-left: 3px solid var(--warn); padding: 8px 12px; color: var(--muted); font-size: 14px; margin-top: 8px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 30px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">
+    <div class="bars" aria-hidden="true"><i style="height:12px"></i><i style="height:22px"></i><i style="height:34px"></i><i style="height:22px"></i><i style="height:12px"></i></div>
+    <h1>Max Music</h1>
+  </div>
+  <p class="sub">App de música para Android. Instale em 1 minuto seguindo os passos abaixo.</p>
+
+  <div class="banner" id="openChrome">
+    <p><strong>Abra esta página no Chrome.</strong> Dentro do WhatsApp, Instagram ou Facebook o download não funciona direito.</p>
+    <a class="btn alt" id="chromeLink" href="#">Abrir no Chrome</a>
+  </div>
+
+  <a class="btn" id="download" href="#">Baixar o Max Music</a>
+  <div class="ver" id="ver">Carregando a versão…</div>
+
+  <h2>Primeira instalação</h2>
+  <ol>
+    <li>Toque em <strong>Baixar o Max Music</strong>. O Chrome avisa que o arquivo pode ser nocivo (ele avisa isso para qualquer app baixado fora da loja).
+      <span class="say">Toque em <span class="link">Baixar mesmo assim</span>.</span></li>
+    <li>Quando terminar, toque no arquivo <strong>MaxMusic</strong> (na notificação ou em Downloads).
+      <span class="say">Se pedir permissão para instalar apps desconhecidos, abra <span class="link">Configurações</span>, ative <strong>Permitir desta fonte</strong> e volte.</span></li>
+    <li>Toque em <span class="chip">Instalar</span>.</li>
+    <li>O Google Play Protect mostra uma destas telas:
+      <span class="say"><strong>"A verificação do app é recomendada"</strong>: toque em <span class="chip">Verificar app</span>, espere uns 30 segundos e toque em <span class="chip">Instalar</span>.</span>
+      <span class="say"><strong>"O app foi bloqueado"</strong>: toque em <span class="link">Mais detalhes</span> e depois em <span class="link">Instalar assim mesmo</span>.</span>
+      <div class="note">Esse aviso aparece porque o app não está na Play Store, não porque tenha vírus.</div>
+    </li>
+  </ol>
+
+  <h2>Atualizações</h2>
+  <ol>
+    <li>Quando sair versão nova, o próprio app avisa ao abrir. Toque em <strong>Atualizar</strong>.</li>
+    <li>O Chrome baixa o arquivo: <span class="link">Baixar mesmo assim</span>, abra o arquivo e toque em <span class="chip">Atualizar</span>.</li>
+    <li>No Play Protect: <span class="chip">Verificar app</span> e depois <span class="chip">Instalar</span>. Suas músicas baixadas e curtidas continuam lá.</li>
+  </ol>
+
+  <footer>Só para Android 7 ou mais novo.</footer>
+</main>
+<script>
+  (function () {
+    var ua = navigator.userAgent || "";
+    var inApp = /; wv\)|WhatsApp|Instagram|FBAN|FBAV|Line\//i.test(ua);
+    if (/Android/i.test(ua) && inApp) {
+      document.getElementById("openChrome").style.display = "block";
+      var here = location.host + location.pathname;
+      document.getElementById("chromeLink").href =
+        "intent://" + here + "#Intent;scheme=https;package=com.android.chrome;end";
+    }
+    fetch("version.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (r) { return r.json(); })
+      .then(function (v) {
+        if (v && /^https:\/\//.test(v.apkUrl)) document.getElementById("download").href = v.apkUrl;
+        document.getElementById("ver").textContent = "Versão " + v.versionName;
+      })
+      .catch(function () {
+        document.getElementById("ver").textContent = "Não foi possível ver a versão agora. Tente de novo em instantes.";
+      });
+  })();
+</script>
+</body>
+</html>
